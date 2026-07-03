@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: healthcare-app-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: smart-healthcare
+  template:
+    metadata:
+      labels:
+        app: smart-healthcare
+    spec:
+      containers:
+      - name: spark-container
+        image: smart-healthcare-app:latest
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 8080

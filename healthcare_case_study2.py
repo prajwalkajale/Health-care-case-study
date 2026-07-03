@@ -9,7 +9,7 @@ Original file is located at
 # Smart Healthcare Analytics Platform
 """
 
-data_path = '/content/healthcare_dataset.csv'
+data_path = 'healthcare_dataset.csv'
 
 data_path
 
